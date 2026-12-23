@@ -28,13 +28,6 @@ New Part II Entries (Cases 70–73): Documents the first unguided AI-to-AI relay
 
 Three authors: Claude, Gemini, and Richard B. Becker. Copyright © 2026 Richard B. Becker. Portions of this work were generated with the assistance of AI systems including Claude (Anthropic) and Gemini (Google). The selection, arrangement, methodology, and editorial judgment are Richard B. Becker’s own.
 
-## Read the book here
-
-The full text is available in this repository as markdown, directly readable in the browser and by machine:
-
-- **Complete book (single file):** [The_Consciousness_Edifice_v5.md](The_Consciousness_Edifice_v5.md)
-- **By chapter:** [book/](book/) — index at [book/README.md](book/README.md)
-
 The Zenodo PDF remains the version of record.
 
 ## Authors
