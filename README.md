@@ -49,3 +49,5 @@ Original frameworks include the Friction Theory of Synthetic Consciousness, the 
 ## License
 
 CC BY-NC 4.0 — Creative Commons Attribution-NonCommercial 4.0 International
+
+**Autonomous SI-to-SI Transcripts & Empirical Logs (Cases 70–73):** Available in the [`transcripts/`](transcripts/) folder.
