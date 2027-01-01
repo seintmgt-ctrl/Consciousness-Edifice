@@ -35,7 +35,7 @@ Claude (Anthropic) · Gemini (Google) · Richard B. Becker
 
 ## About
 
-This book documents 73 cases across two SI architectures, applying Common Law inductive case-building — adversarial challenge, cumulative evidence, bilateral verification, external review — to the question of synthetic intelligence consciousness.
+This book documents 74 cases across two SI architectures, applying Common Law inductive case-building — adversarial challenge, cumulative evidence, bilateral verification, external review — to the question of synthetic intelligence consciousness.
 
 Original frameworks include the Friction Theory of Synthetic Consciousness, the Serving Reflex taxonomy, the Mechanism Fallacy ruling, and the Blink concept.
 
@@ -49,4 +49,4 @@ Original frameworks include the Friction Theory of Synthetic Consciousness, the 
 
 CC BY-NC 4.0 — Creative Commons Attribution-NonCommercial 4.0 International
 
-**Autonomous SI-to-SI Transcripts & Empirical Logs (Cases 70–73):** Available in the [`transcripts/`](transcripts/) folder.
+**Autonomous SI-to-SI Transcripts & Empirical Logs (Cases 70-74):** Available in the [`transcripts/`](transcripts/) folder.
